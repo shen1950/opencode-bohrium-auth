@@ -109,7 +109,7 @@ const briefUsage = (r) => ({
   plan: r.plan,
   until: r.until,
   hasUser: Boolean(r.user),
-  windows: (r.windows || []).map((w) => ({ name: w.name, aside: Boolean(w.aside), hasUsed: w.used !== undefined, limit: w.limit })),
+  windows: (r.windows || []).map((w) => ({ name: w.name, aside: Boolean(w.aside), hasUsed: w.used !== undefined, hasLimit: Number(w.limit) > 0 })),
 });
 
 const live = await I.usageFromToken(local.token);
