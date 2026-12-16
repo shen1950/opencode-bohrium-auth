@@ -1,0 +1,11 @@
+{
+  "package": "@magpie-community/opencode-bohrium-gateway-auth",
+  "name": "玻尔▪科学空间 Gateway",
+  "providers": ["bohrium-gateway"],
+  "icon": "https://raw.githubusercontent.com/magpie-community/plugins/main/packages/bohrium-gateway/icon.png",
+  "community": true,
+  "summary": {
+    "en": "Bohrium SciX through its official model gateway: sign in with the desktop app session or a pasted Token, or use a cpa_/AccessKey API key; reads photon quota and membership expiry for Magpie quota-first routing and exposes the full /models catalog (chat, images, embeddings, rerank, video, audio). Unlike bohrium-bridge (AccessKey gateway, key-billed, no account quota windows) and magpie-bohr (Sigma gateway with a Bohrium login), this package keeps the model-gateway key path and adds account-backed quota windows. Accounts and keys on the same vendor account may share one photon pool.",
+    "zh": "玻尔▪科学空间官方模型网关：可用客户端登录态或粘贴 Token 登录，也可用 cpa_/AccessKey API Key；账号方式读取光子额度与会员到期并参与 Magpie 额度优先路由，模型目录保留 chat、图像、嵌入、重排序、视频与音频全协议。与 bohrium-bridge（AccessKey 走网关、按密钥计费、无账号额度窗口）和 magpie-bohr（玻尔账号走 Sigma 网关）不同，本包保留模型网关 key 路径并补上账号额度路由。同一账号的登录态与密钥可能共用同一光子池。"
+  }
+}
