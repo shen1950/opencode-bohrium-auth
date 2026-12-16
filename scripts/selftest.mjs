@@ -8,10 +8,10 @@ const out = (label, value) => console.log(`\n== ${label} ==\n${typeof value === 
 // ---- 纯函数 ----
 assert.equal(I.parseDateMs("2027-01-15"), Date.parse("2027-01-15T23:59:59.999+08:00"));
 assert.equal(I.parseDateMs(""), 0);
-assert.equal(I.parseDateMs(1805114905), 1805114905000);
-const ident = I.identityOf("x.eyJleHAiOjE4MDUxMTQ5MDUsImlkZW50aXR5Ijp7InVzZXJJZCI6MTAwMDAwMX19.y");
+assert.equal(I.parseDateMs(2000000000), 2000000000000);
+const ident = I.identityOf("x.eyJleHAiOjIwMDAwMDAwMDAsImlkZW50aXR5Ijp7InVzZXJJZCI6MTAwMDAwMX19.y");
 assert.equal(ident.uid, "1000001");
-assert.equal(ident.exp, 1805114905);
+assert.equal(ident.exp, 2000000000);
 assert.equal(I.normalizeTokenInput("sso-brmToken=a.b.c; brmToken=x.y.z"), "a.b.c");
 assert.equal(I.normalizeTokenInput("brmToken=x.y.z"), "x.y.z");
 assert.equal(I.normalizeTokenInput("a.b.c"), "a.b.c");
