@@ -21,7 +21,9 @@
     "magpie",
     "bohrium",
     "scix",
-    "玻尔"
+    "玻尔",
+    "auth",
+    "bohrium-gateway"
   ],
   "license": "MIT",
   "repository": {
