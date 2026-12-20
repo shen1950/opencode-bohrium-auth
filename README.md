@@ -2,7 +2,7 @@
 
 玻尔▪科学空间（Bohrium / SciX）的 Magpie 插件项目。
 
-公开仓库：https://github.com/shen1950/opencode-bohrium-auth （MIT，provider id `bohrium-gateway`）。Magpie 社区发布包在 `dist/community/bohrium-gateway/`，提交 PR 的步骤与文案见 `dist/community/PR.md`。
+公开仓库：https://github.com/shen1950/opencode-bohrium-auth （MIT，provider id `bohrium-gateway`）。仓库已打 `magpie-plugin` topic，会出现在 Magpie「插件 → 发现 → 未审核」。社区仓库不接受外部新包，所以不走 registry PR；根目录 `package.json` 是 GitHub 安装入口，`plugin/` 是插件本体。
 
 ## 结论
 
